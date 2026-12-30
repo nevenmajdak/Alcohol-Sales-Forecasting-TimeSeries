@@ -77,7 +77,7 @@ The 12-month average ran 10.7 % above the pre-COVID trend in 2021 and 3.9 % belo
 │   ├── 10_residuals.png            # Checking the errors of the final model
 │   ├── 11_forecast.png             # 24-month forecast with 95% interval
 │   ├── 12_linear_train_test.png    # Linear trend and seasonality: train vs. test
-│   ├── 13_quadratic_train_test.png # uadratic trend and seasonality: train vs. test
+│   ├── 13_quadratic_train_test.png # Quadratic trend and seasonality: train vs. test
 │   ├── 14_scenario_2048.png        # Long-term trend scenario to 2048 (not a forecast)
 │   └── 15_covid_effect.png         # COVID-19 jump above trend and later slowdown
 ├── requirements.txt
