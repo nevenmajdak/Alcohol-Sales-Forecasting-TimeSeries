@@ -89,7 +89,7 @@ Forecasting models are implemented directly in the notebook with NumPy and SciPy
 ## How to run
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/alcohol_sales_forecasting.ipynb
+jupyter notebook alcohol_sales_forecasting.ipynb
 ```
 
 ## Data source
